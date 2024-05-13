@@ -40,4 +40,4 @@ test application for MCU: [tester app](https://github.com/CeSiumUA/stm32_nrf24l0
 Fedir Katushonok
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/users/CeSiumUA/projects/5)
