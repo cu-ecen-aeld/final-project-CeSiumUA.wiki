@@ -1,8 +1,5 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project aims to develop a software (driver and a daemon) that will allow to communicate with other boards or MCUs via GFSK provided by nrf24l01 radio-modules, and create a ready solution which could be easily deployed to a SBC (like RaspberryPi or OrangePi) by using Buildroot. The motivation behind this solution sources from desire to learn more about embedded Linux drivers development, as well as to create a useful solution, which can be used for home-automation projects or similar, where some long range wireless communication required.
 
 
 # Target Build System
