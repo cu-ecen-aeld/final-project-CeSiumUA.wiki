@@ -1,5 +1,6 @@
 # Overview
 This project aims to develop a software (driver and a daemon) that will allow to communicate with other boards or MCUs via GFSK provided by nrf24l01 radio-modules, and create a ready solution which could be easily deployed to a SBC (like RaspberryPi or OrangePi) by using Buildroot. The motivation behind this solution sources from desire to learn more about embedded Linux drivers development, as well as to create a useful solution, which can be used for home-automation projects or similar, where some long range wireless communication required.
+
 ![FInal_project_chart](https://github.com/cu-ecen-aeld/final-project-CeSiumUA/assets/46378315/11289243-9685-410b-a6f3-022fd5d4b737)
 
 
@@ -7,21 +8,22 @@ This project aims to develop a software (driver and a daemon) that will allow to
 Buildroot will be used as a build system for this project, do to it flexibility, better documentation and much faster build time (compared to Yocto)
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+OrangePi Zero (Provided by myself).
++ 2x nrf24l01 for radio communication (1 for testing with MCU, 1 for the project itself)
++ 1 MCU (STM32F411RET6) for testing
++ LCD display
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+Buildroot, [MQTT-C](https://github.com/LiamBindle/MQTT-C)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+This project will use code from aesdchar driver with ioctl from Assignment 9 as a starting point, and used as a reference/modified according to project goal
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+This project will uncover some new areas, as: SPI/I2C drivers development, working with peripheral devices in embedded linux, advanced embedded linux networking, interaction with MQTT
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+This project builds on the next component of the previous courses: [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki)
 
 # Source Code Organization
 TBD: Modify the content below:
