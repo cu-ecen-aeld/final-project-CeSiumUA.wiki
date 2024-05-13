@@ -11,7 +11,7 @@ Buildroot will be used as a build system for this project, do to it flexibility,
 OrangePi Zero (Provided by myself).
 + 2x nrf24l01 for radio communication (1 for testing with MCU, 1 for the project itself)
 + 1 MCU (STM32F411RET6) for testing
-+ LCD display
++ OLED display
 
 # Open Source Projects Used
 Buildroot, [MQTT-C](https://github.com/LiamBindle/MQTT-C)
@@ -28,18 +28,16 @@ This project builds on the next component of the previous courses: [components f
 # Source Code Organization
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot: [final-project-CeSiumUA](https://github.com/cu-ecen-aeld/final-project-CeSiumUA)
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
+nrf24l01 linux driver code will be hosted in in a repository at [nrf24l01_linux_driver](https://github.com/CeSiumUA/nrf24l01_linux_driver)
+OLED display driver code: [oled_linux_driver](https://github.com/CeSiumUA/oled_linux_driver)
+retransmitter: [retransmitter](https://github.com/CeSiumUA/retransmitter)
+test application for MCU: [tester app](https://github.com/CeSiumUA/stm32_nrf24l01)
 
 ## Team project members:
 
-TBD: list members.  List high level role in the project for each member
+Fedir Katushonok
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
