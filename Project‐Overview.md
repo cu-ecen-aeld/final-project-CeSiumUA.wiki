@@ -26,7 +26,7 @@ This project will use code from aesdchar driver with ioctl from Assignment 9 as 
 This project will uncover some new areas, as: SPI/I2C drivers development, working with peripheral devices in embedded linux, advanced embedded linux networking, interaction with MQTT
 
 # Shared Material
-This project builds on the next component of the previous courses: [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki)
+This project builds on the next component of the previous courses: [assignment 9 repo](https://github.com/cu-ecen-aeld/assignment9), [assignment 3, tag assignmennt 9](https://github.com/cu-ecen-aeld/assignments-3-and-later-CeSiumUA/tree/assignment-9-complete)
 
 # Source Code Organization
 Buildroot: [final-project-CeSiumUA](https://github.com/cu-ecen-aeld/final-project-CeSiumUA)
