@@ -9,6 +9,9 @@ Buildroot will be used as a build system for this project, do to it flexibility,
 
 # Hardware Platform
 OrangePi Zero (Provided by myself).
+
+Buildroot support for OrangePi Zero: https://github.com/buildroot/buildroot/tree/master/board/orangepi/orangepi-zero
+
 + 2x nrf24l01 for radio communication (1 for testing with MCU, 1 for the project itself)
 + 1 MCU (STM32F411RET6) for testing
 + OLED display
