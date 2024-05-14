@@ -26,13 +26,14 @@ This project will uncover some new areas, as: SPI/I2C drivers development, worki
 This project builds on the next component of the previous courses: [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki)
 
 # Source Code Organization
-TBD: Modify the content below:
-
 Buildroot: [final-project-CeSiumUA](https://github.com/cu-ecen-aeld/final-project-CeSiumUA)
 
 nrf24l01 linux driver code will be hosted in in a repository at [nrf24l01_linux_driver](https://github.com/CeSiumUA/nrf24l01_linux_driver)
+
 OLED display driver code: [oled_linux_driver](https://github.com/CeSiumUA/oled_linux_driver)
+
 retransmitter: [retransmitter](https://github.com/CeSiumUA/retransmitter)
+
 test application for MCU: [tester app](https://github.com/CeSiumUA/stm32_nrf24l01)
 
 ## Team project members:
