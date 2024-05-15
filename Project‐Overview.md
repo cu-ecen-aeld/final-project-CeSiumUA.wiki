@@ -29,7 +29,7 @@ This project will uncover some new areas, as: SPI/I2C drivers development, worki
 This project builds on the next component of the previous courses: [assignment 9 repo](https://github.com/cu-ecen-aeld/assignment9), [assignment 3, tag assignmennt 9](https://github.com/cu-ecen-aeld/assignments-3-and-later-CeSiumUA/tree/assignment-9-complete)
 
 # Source Code Organization
-Buildroot: [final-project-CeSiumUA](https://github.com/cu-ecen-aeld/final-project-CeSiumUA)
+Buildroot: [final-project-CeSiumUA](https://github.com/CeSiumUA/final-project-CeSiumUA)
 
 nrf24l01 linux driver code will be hosted in in a repository at [nrf24l01_linux_driver](https://github.com/CeSiumUA/nrf24l01_linux_driver)
 
