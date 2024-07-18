@@ -41,3 +41,6 @@ Fedir Katushonok
 
 # Schedule Page
 [Project Schedule](https://github.com/users/CeSiumUA/projects/5)
+
+# Final Project Video
+[Final-Project-Video](https://github.com/cu-ecen-aeld/final-project-CeSiumUA/wiki/Fedir's-Final-Project-Video)
